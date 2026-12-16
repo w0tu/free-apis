@@ -2384,6 +2384,14 @@
       "cors": "Yes"
     },
     {
+      "name": "TronixRent",
+      "url": "https://tronix.rent/v1/dashboard",
+      "description": "TRON Energy and Bandwidth quotes and estimated TRX burn for USDT transfers (free read-only API; rentals are paid)",
+      "auth": "No",
+      "https": true,
+      "cors": "No"
+    },
+    {
       "name": "VALR",
       "url": "https://docs.valr.com/",
       "description": "Cryptocurrency Exchange based in South Africa",
